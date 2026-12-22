@@ -7619,6 +7619,12 @@
       "forecast": "failed",
       "scoring": "ok",
       "forecast_error": "ValueError: Latest candle lacks contiguous feature/sequence history"
+    },
+    {
+      "at": "2026-12-22T18:01:33.115636+00:00",
+      "forecast": "failed",
+      "scoring": "pending",
+      "forecast_error": "ValueError: Insufficient contiguous history for sequences"
     }
   ],
   "latest_feed": {
