@@ -7637,6 +7637,12 @@
       "forecast": "failed",
       "scoring": "ok",
       "forecast_error": "ValueError: Insufficient contiguous history for sequences"
+    },
+    {
+      "at": "2026-12-23T11:37:50.837843+00:00",
+      "forecast": "failed",
+      "scoring": "pending",
+      "forecast_error": "ValueError: Insufficient contiguous history for sequences"
     }
   ],
   "latest_feed": {
