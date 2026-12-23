@@ -7641,7 +7641,7 @@
     {
       "at": "2026-12-23T11:37:50.837843+00:00",
       "forecast": "failed",
-      "scoring": "pending",
+      "scoring": "ok",
       "forecast_error": "ValueError: Insufficient contiguous history for sequences"
     }
   ],
