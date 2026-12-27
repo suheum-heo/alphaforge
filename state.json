@@ -7296,7 +7296,10 @@
       "validation_through": "2026-06-30T23:00:00+00:00",
       "generated_at": "2026-12-27T00:56:05.180160+00:00",
       "recorded_at": "2026-12-27T00:56:05.183156+00:00",
-      "status": "pending"
+      "status": "scored",
+      "target_close_usd": 49194.29,
+      "realized_log_return": -0.0022248142771368285,
+      "scored_at": "2026-12-27T07:23:03.357844+00:00"
     },
     {
       "symbol": "ETH-USD",
@@ -7313,7 +7316,10 @@
       "validation_through": "2026-06-30T23:00:00+00:00",
       "generated_at": "2026-12-27T00:56:05.180160+00:00",
       "recorded_at": "2026-12-27T00:56:05.183156+00:00",
-      "status": "pending"
+      "status": "scored",
+      "target_close_usd": 1575.77,
+      "realized_log_return": -0.00149022346048843,
+      "scored_at": "2026-12-27T07:23:03.357844+00:00"
     },
     {
       "symbol": "BTC-USD",
@@ -8305,7 +8311,7 @@
     {
       "at": "2026-12-27T07:22:59.375018+00:00",
       "forecast": "ok",
-      "scoring": "pending"
+      "scoring": "ok"
     }
   ],
   "latest_feed": {
